@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-12",
+  "jobs": [
+    {"id":"asrb-t3t4","title":"Technical Assistant (T-3 & T-4)","org":"ASRB / ICAR","scope":"all-india","tags":["btech-cse","graduate"],"last_date":"2026-12-17","apply_url":"https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx","source_url":"https://www.asrb.org.in/"},
+    {"id":"becil-dmrc","title":"Executive (IT)","org":"BECIL / DMRC","scope":"all-india","tags":["btech-cse"],"last_date":"2026-12-17","apply_url":"https://becilregistration.in/","source_url":"https://becilregistration.in/"},
+    {"id":"upsc-cds1-27","title":"CDS (I) 2027","org":"UPSC","scope":"all-india","tags":["graduate"],"last_date":"2026-12-22","apply_url":"https://upsconline.gov.in/upsc/OTRP/","source_url":"https://upsc.gov.in/"},
+    {"id":"rbi-gradea","title":"Officer Grade A","org":"RBI","scope":"all-india","tags":["graduate"],"last_date":"2026-12-24","apply_url":"https://opportunities.rbi.org.in/","source_url":"https://opportunities.rbi.org.in/"},
+    {"id":"bhel-et","title":"Engineer / Executive Trainee","org":"BHEL","scope":"all-india","tags":["btech-cse"],"last_date":"2026-12-28","apply_url":"http://careers.bhel.in/index.jsp","source_url":"http://careers.bhel.in/index.jsp"},
+    {"id":"tcil-cloud","title":"Cloud Solution Architect","org":"TCIL","scope":"all-india","tags":["btech-cse"],"last_date":"2026-12-28","apply_url":"https://www.tcil.net.in/current_opening.php","source_url":"https://www.tcil.net.in/current_opening.php"},
+    {"id":"meity-sci-b","title":"Scientist 'B'","org":"MeitY","scope":"all-india","tags":["btech-cse"],"last_date":"2026-12-31","apply_url":"https://www.meity.gov.in/-0","source_url":"https://www.meity.gov.in/"},
+    {"id":"barc-so-2027","title":"Scientific Officer (OCES/DGFS 2027)","org":"BARC","scope":"all-india","tags":["btech-cse"],"last_date":"2027-01-12","apply_url":"https://barcocesexam.in/","source_url":"https://barcocesexam.in/"},
+    {"id":"ppsc-watch","title":"Check latest PPSC notifications","org":"PPSC","scope":"punjab","tags":["graduate","btech-cse"],"last_date":"2027-12-31","apply_url":"https://ppsc.gov.in/","source_url":"https://ppsc.gov.in/"},
+    {"id":"psssb-watch","title":"Check latest PSSSB notifications","org":"PSSSB","scope":"punjab","tags":["graduate"],"last_date":"2027-12-31","apply_url":"https://sssb.punjab.gov.in/","source_url":"https://sssb.punjab.gov.in/"},
+    {"id":"pspcl-watch","title":"Check latest PSPCL recruitment","org":"PSPCL","scope":"punjab","tags":["btech-cse"],"last_date":"2027-12-31","apply_url":"https://pspcl.in/Recruitment","source_url":"https://pspcl.in/Recruitment"}
+  ]
+}

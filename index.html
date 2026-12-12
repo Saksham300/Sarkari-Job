@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Sarkari Job Check</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b6b45">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<style>
+:root{--bg:#f2f5f3;--card:#fff;--ink:#14231c;--mute:#5b6b63;--line:#d9e2dd;--acc:#0b6b45;--accfg:#fff;--warn:#b42318;--warnbg:#fde8e6}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1713;--card:#17221c;--ink:#e8f0eb;--mute:#9bb0a5;--line:#2a3a31;--acc:#3fbf88;--accfg:#08140e;--warn:#ff8a7a;--warnbg:#3a1a17}}
+*{box-sizing:border-box}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:20px 16px 8px;max-width:640px;margin:auto}
+h1{margin:0;font-size:26px;letter-spacing:-.5px}
+.sub{color:var(--mute);margin:4px 0 12px;font-size:14px}
+input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px}
+.chip{flex:none;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--accfg);border-color:var(--acc)}
+main{max-width:640px;margin:auto;padding:8px 16px 40px;display:grid;gap:12px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.org{font-weight:700;font-size:13px;color:var(--acc)}
+.job h2{margin:2px 0 8px;font-size:18px}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mute);gap:8px;flex-wrap:wrap}
+.days{padding:3px 10px;border-radius:99px;background:var(--bg);font-weight:600;color:var(--ink)}
+.days.urgent{background:var(--warnbg);color:var(--warn)}
+.btns{display:flex;gap:8px;margin-top:12px}
+.btns a{flex:1;text-align:center;padding:11px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px}
+.apply{background:var(--acc);color:var(--accfg)}
+.src{border:1px solid var(--line);color:var(--ink)}
+.empty,.note{color:var(--mute);font-size:13px;text-align:center;padding:12px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style></head><body>
+<header>
+<h1>Sarkari Job Check</h1>
+<p class="sub" id="upd">Loading jobs…</p>
+<input id="q" type="search" placeholder="Search job or department" aria-label="Search jobs">
+<div class="chips" id="chips"></div>
+</header>
+<main id="list"></main>
+<p class="note">This app only collects links. It is not an official source. Always confirm dates and eligibility in the official notification before applying.</p>
+<script>
+const FILTERS=[["all","All"],["punjab","Punjab"],["all-india","All-India"],["btech-cse","B.Tech CSE"],["graduate","Any Graduate"]];
+let jobs=[],active="all";
+const $=id=>document.getElementById(id);
+const daysLeft=d=>Math.ceil((new Date(d+"T23:59:59")-new Date())/864e5);
+function chips(){
+  $("chips").innerHTML="";
+  FILTERS.forEach(([k,l])=>{
+    const b=document.createElement("button");
+    b.className="chip";b.textContent=l;b.setAttribute("aria-pressed",k===active);
+    b.onclick=()=>{active=k;chips();render()};
+    $("chips").append(b);
+  });
+}
+function render(){
+  const q=$("q").value.toLowerCase();
+  const rows=jobs.filter(j=>daysLeft(j.last_date)>=0)
+    .filter(j=>active==="all"||j.scope===active||j.tags.includes(active))
+    .filter(j=>(j.title+" "+j.org).toLowerCase().includes(q))
+    .sort((a,b)=>a.last_date.localeCompare(b.last_date));
+  $("list").innerHTML=rows.length?"":'<p class="empty">No jobs match. Try a different filter.</p>';
+  rows.forEach(j=>{
+    const n=daysLeft(j.last_date),watch=n>365;
+    const el=document.createElement("article");el.className="job";
+    el.innerHTML=`<div class="org"></div><h2></h2>
+      <div class="meta"><span class="d"></span><span class="days ${n<=5&&!watch?"urgent":""}"></span></div>
+      <div class="btns"><a class="apply" target="_blank" rel="noopener">Apply now</a><a class="src" target="_blank" rel="noopener">Official site</a></div>`;
+    el.querySelector(".org").textContent=j.org;
+    el.querySelector("h2").textContent=j.title;
+    el.querySelector(".d").textContent=watch?"Open page, check for new posts":"Last date: "+new Date(j.last_date).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
+    el.querySelector(".days").textContent=watch?"Watch":n===0?"Last day":n+" days left";
+    el.querySelector(".apply").href=j.apply_url;
+    el.querySelector(".src").href=j.source_url;
+    $("list").append(el);
+  });
+}
+fetch("jobs.json").then(r=>r.json()).then(d=>{
+  jobs=d.jobs;$("upd").textContent="Data updated "+d.updated;render();
+}).catch(()=>{$("upd").textContent="Could not load jobs.json. Check your connection.";});
+$("q").oninput=render;chips();
+if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script></body></html>
