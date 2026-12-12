@@ -1,16 +1,921 @@
 {
-  "updated": "2026-12-12",
-  "jobs": [
-    {"id":"asrb-t3t4","title":"Technical Assistant (T-3 & T-4)","org":"ASRB / ICAR","scope":"all-india","tags":["btech-cse","graduate"],"last_date":"2026-12-17","apply_url":"https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx","source_url":"https://www.asrb.org.in/"},
-    {"id":"becil-dmrc","title":"Executive (IT)","org":"BECIL / DMRC","scope":"all-india","tags":["btech-cse"],"last_date":"2026-12-17","apply_url":"https://becilregistration.in/","source_url":"https://becilregistration.in/"},
-    {"id":"upsc-cds1-27","title":"CDS (I) 2027","org":"UPSC","scope":"all-india","tags":["graduate"],"last_date":"2026-12-22","apply_url":"https://upsconline.gov.in/upsc/OTRP/","source_url":"https://upsc.gov.in/"},
-    {"id":"rbi-gradea","title":"Officer Grade A","org":"RBI","scope":"all-india","tags":["graduate"],"last_date":"2026-12-24","apply_url":"https://opportunities.rbi.org.in/","source_url":"https://opportunities.rbi.org.in/"},
-    {"id":"bhel-et","title":"Engineer / Executive Trainee","org":"BHEL","scope":"all-india","tags":["btech-cse"],"last_date":"2026-12-28","apply_url":"http://careers.bhel.in/index.jsp","source_url":"http://careers.bhel.in/index.jsp"},
-    {"id":"tcil-cloud","title":"Cloud Solution Architect","org":"TCIL","scope":"all-india","tags":["btech-cse"],"last_date":"2026-12-28","apply_url":"https://www.tcil.net.in/current_opening.php","source_url":"https://www.tcil.net.in/current_opening.php"},
-    {"id":"meity-sci-b","title":"Scientist 'B'","org":"MeitY","scope":"all-india","tags":["btech-cse"],"last_date":"2026-12-31","apply_url":"https://www.meity.gov.in/-0","source_url":"https://www.meity.gov.in/"},
-    {"id":"barc-so-2027","title":"Scientific Officer (OCES/DGFS 2027)","org":"BARC","scope":"all-india","tags":["btech-cse"],"last_date":"2027-01-12","apply_url":"https://barcocesexam.in/","source_url":"https://barcocesexam.in/"},
-    {"id":"ppsc-watch","title":"Check latest PPSC notifications","org":"PPSC","scope":"punjab","tags":["graduate","btech-cse"],"last_date":"2027-12-31","apply_url":"https://ppsc.gov.in/","source_url":"https://ppsc.gov.in/"},
-    {"id":"psssb-watch","title":"Check latest PSSSB notifications","org":"PSSSB","scope":"punjab","tags":["graduate"],"last_date":"2027-12-31","apply_url":"https://sssb.punjab.gov.in/","source_url":"https://sssb.punjab.gov.in/"},
-    {"id":"pspcl-watch","title":"Check latest PSPCL recruitment","org":"PSPCL","scope":"punjab","tags":["btech-cse"],"last_date":"2027-12-31","apply_url":"https://pspcl.in/Recruitment","source_url":"https://pspcl.in/Recruitment"}
-  ]
+ "updated": "2026-12-12",
+ "jobs": [
+  {
+   "id": "asrb-t3t4",
+   "title": "Technical Assistant (T-3 & T-4)",
+   "org": "ASRB / ICAR",
+   "scope": "all-india",
+   "tags": [
+    "btech-cse",
+    "graduate"
+   ],
+   "last_date": "2026-12-17",
+   "apply_url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
+   "source_url": "https://www.asrb.org.in/"
+  },
+  {
+   "id": "becil-dmrc",
+   "title": "Executive (IT)",
+   "org": "BECIL / DMRC",
+   "scope": "all-india",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2026-12-17",
+   "apply_url": "https://becilregistration.in/",
+   "source_url": "https://becilregistration.in/"
+  },
+  {
+   "id": "upsc-cds1-27",
+   "title": "CDS (I) 2027",
+   "org": "UPSC",
+   "scope": "all-india",
+   "tags": [
+    "graduate"
+   ],
+   "last_date": "2026-12-22",
+   "apply_url": "https://upsconline.gov.in/upsc/OTRP/",
+   "source_url": "https://upsc.gov.in/"
+  },
+  {
+   "id": "rbi-gradea",
+   "title": "Officer Grade A",
+   "org": "RBI",
+   "scope": "all-india",
+   "tags": [
+    "graduate"
+   ],
+   "last_date": "2026-12-24",
+   "apply_url": "https://opportunities.rbi.org.in/",
+   "source_url": "https://opportunities.rbi.org.in/"
+  },
+  {
+   "id": "bhel-et",
+   "title": "Engineer / Executive Trainee",
+   "org": "BHEL",
+   "scope": "all-india",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2026-12-28",
+   "apply_url": "http://careers.bhel.in/index.jsp",
+   "source_url": "http://careers.bhel.in/index.jsp"
+  },
+  {
+   "id": "tcil-cloud",
+   "title": "Cloud Solution Architect",
+   "org": "TCIL",
+   "scope": "all-india",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2026-12-28",
+   "apply_url": "https://www.tcil.net.in/current_opening.php",
+   "source_url": "https://www.tcil.net.in/current_opening.php"
+  },
+  {
+   "id": "meity-sci-b",
+   "title": "Scientist 'B'",
+   "org": "MeitY",
+   "scope": "all-india",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2026-12-31",
+   "apply_url": "https://www.meity.gov.in/-0",
+   "source_url": "https://www.meity.gov.in/"
+  },
+  {
+   "id": "barc-so-2027",
+   "title": "Scientific Officer (OCES/DGFS 2027)",
+   "org": "BARC",
+   "scope": "all-india",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2027-01-12",
+   "apply_url": "https://barcocesexam.in/",
+   "source_url": "https://barcocesexam.in/"
+  },
+  {
+   "id": "ppsc-watch",
+   "title": "Check latest PPSC notifications",
+   "org": "PPSC",
+   "scope": "punjab",
+   "tags": [
+    "graduate",
+    "btech-cse"
+   ],
+   "last_date": "2027-12-31",
+   "apply_url": "https://ppsc.gov.in/",
+   "source_url": "https://ppsc.gov.in/"
+  },
+  {
+   "id": "psssb-watch",
+   "title": "Check latest PSSSB notifications",
+   "org": "PSSSB",
+   "scope": "punjab",
+   "tags": [
+    "graduate"
+   ],
+   "last_date": "2027-12-31",
+   "apply_url": "https://sssb.punjab.gov.in/",
+   "source_url": "https://sssb.punjab.gov.in/"
+  },
+  {
+   "id": "pspcl-watch",
+   "title": "Check latest PSPCL recruitment",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2027-12-31",
+   "apply_url": "https://pspcl.in/Recruitment",
+   "source_url": "https://pspcl.in/Recruitment"
+  },
+  {
+   "id": "6f9b6be19d",
+   "title": "TS Notifications",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://docs.pspcl.in/vieworders.html?ofc=tsnot",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "5d8c343329",
+   "title": "Link to Apply Online for Apprenticeship in Lineman Trade for the Session 2026-27",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://recruitment.pspcl.in/",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "757b866118",
+   "title": "Recruitment for the post of Junior Engineer/Electrical against CRA 316/26.",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/otherlinks/CRA-316-26.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "0fdf88869b",
+   "title": "Recruitment for the posts of Junior Engineer/Electrical, Junior Engineer/Sub-Station and Junior Engineer/Civil against CRA 303/24",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA-303-24.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "20469a483f",
+   "title": "Recruitment for the posts of Electrician Grade-II, Junior Plant Attendant, Junior Plant Attendant (Chemical) and Law Officer Grade-II in PSP",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA-306-24.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "c2d57814e9",
+   "title": "Advertisement for the post of Director/Finance in Punjab State Power Corporation",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://home.pspcl.in/LatestNewsDoc/Letter_for_Director_Finance-16_07_2026_04_15_15.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "9820ee77e6",
+   "title": "Recruitment of 3000 No. Assistant Lineman based on ITI in Electrician or Wireman Trade under CRA 318/2026",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/otherlinks/CRA-318-2026.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "912cc3ece6",
+   "title": "Recruitment of 3289 No. Assistant Lineman based on NAC in Lineman Trade under CRA 317/2026",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/otherlinks/CRA-317-2026.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "92755fbf5d",
+   "title": "Recruitment for various cadres vide Advertisement CRA 314/26",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/otherlinks/CRA-314-2026.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "272f610d3e",
+   "title": "Recruitment of Deputy Secretary/Legal on contractual basis in PSPCL against advertisement no. Cont./DSL/02/2026 - 10.04.2026",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/otherlinks/DeputySecretaryLegal.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "6319c6dc49",
+   "title": "Detailed Advertisement for 3000 post of Assistant Lineman under CRA No. 315/26.",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/admin/Tenders/CRA_315_OF_2026_ALM_3000_Posts.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "e8d2ab7a63",
+   "title": "Advertisement for the post of Director/Generation in PSPCL",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/admin/Tenders/DocScanner31032202256.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "dfb45c4e5e",
+   "title": "ADVERTISEMENT FOR THE POST OF CHAIRPERSON IN PUNJAB STATE ELECTRICITY REGULATORY COMMISSION",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/admin/Tenders/REGULATORY12032026.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "167aba1c9e",
+   "title": "Recruitment of AE/OT (Electrical) against CRA 12 of 2025 in PSPCL",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/OTHERLINKS/CRA-12-2025.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "d8b196fdf0",
+   "title": "Detailed Advertisement (Employment Notification no. 1 of 2026 dated 24.02.2026) in respect of recruitment of 13 no. posts of Statutory Manpo",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/otherlinks/Employment_Notification.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "8f9fc5e74a",
+   "title": "Recruitment of Legal Advisor on contractual basis in PSPCL against advertisement no. Cont./LA/01/2026 - 13.02.2026",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CONTLA012026.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "13c7e1e6a6",
+   "title": "Recruitment for 3000 posts of Assistant Lineman under Advt. No. 312/25.",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA_31225.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "841d1fbae1",
+   "title": "Recruitment for the Posts of Assistant Sub Station Attendant and Test Mechanic against CRA 305/24",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA-305-24.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "753e0b589e",
+   "title": "ADVERTISEMENT FOR THE POST OF DIRECTOR/COMMERCIAL IN PUNJAB STATE POWER CORPORATION LIMITED",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/DIRECTOR29082025.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "8e6e8c2fc8",
+   "title": "Detailed Advertisement (Employment Notification no. 1 of 2025 dated 14.07.2025) in respect of recruitment of 31 no. posts of Statutory Manpo",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/EN_0114072025.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "cc6ff01c7d",
+   "title": "Recruitment for the posts of Technician Gr-2/Mechanical and Technician Gr-2/Instrumentation in PSPCL against CRA 307/24.",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA_307_24150324.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "fefcaa4e2d",
+   "title": "Recruitment for the posts of Assistant Junior Specialist/Electrical, Assistant Junior Specialist/Mechanical and Supervisor Instrumentation i",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA_308_24150324.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1f4be08d13",
+   "title": "Advertisement for the post of Member in Punjab State Electricity Regulatory Commission",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/Post_of_Member_in_PSERC__PSPCL_website.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "48ad785419",
+   "title": "Recruitment for 1 no. post of Company Secretary in PSPCL against CRA 313/2025",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA_3132025.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "f24e3cbae9",
+   "title": "Recruitment for the posts of Accounts Officer (AO), Assistant Manager/HR (AM/HR), Revenue Accountant (RA) & Internal Auditor (IA) in PSPCL a",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA-304-24.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "2715f5a94f",
+   "title": "Recruitment for the post of Assistant Engineer/OT (Electrical) against CRA 272/11",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA_27211.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "55b62f66d1",
+   "title": "Detailed Advertisement (Employment Notification No :03/24 Dated: 23/122024) for the recruitment of 28 no. posts of Statutory Manpower on con",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/DetailedAdvertisement24122024.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "2dbfb3b161",
+   "title": "Recruitment for the post of Assistant Engineer/OT (Electrical Cadre) in the discipline of Electronics & Communication Engineering in PSPCL v",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA_31124.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "431a453b5f",
+   "title": "Advertisement for the post of Director (Finance) in PSPCL",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/Director17092024.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1aa3cd5942",
+   "title": "ADVERTISEMENT FOR THE POST OF CHAIRMAN-cum-MANAGING DIRECTOR AND DIRECTORS IN PSPCL AND PSTCL",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/DOC20240909WA0013neww.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "9b3c8289bf",
+   "title": "Recruitment Notice for the post of Assistant Engineer/OT (Electrical) in the discipline of Electrical Engineering in PSPCL vide CRA no. 310/",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA_31024.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "e57d52957d",
+   "title": "Detailed Advertisement (Employment Notification No :02/24 Dated: 02.08.2024) for the recruitment of 57 no. posts of Statutory Manpower on co",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/Employment_notificati02082024.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "6846317fdd",
+   "title": "Advertisement for the post of Member in Punjab State Electricity Regulatory Commission.",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/Advertisement_PSERC22072024.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "266a33477c",
+   "title": "Recruitment for the post of AE-OT (Electrical) in Mechanical discipline in PSPCL against CRA 309/24 (GATE 2024).",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA_309_24.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "5c9515ff97",
+   "title": "Recruitment for the post of Assistant Manager/IT Systems in PSPCL against CRA 302/23",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA-302-23.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "95895a599a",
+   "title": "Recruitment for the post of Assistant Lineman in PSPCL against CRA 301/23",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/CRA-301-23.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "dfc8eb1085",
+   "title": "ADVERTISEMENT FOR THE POST OF DIRECTOR (FINANCE / COMMERCIAL) IN PUNJAB STATE TRANSMISSION CORPORATION LIMITED",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/FINANCEinPSPCL42112023.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "3c9cd68086",
+   "title": "ADVERTISEMENT FOR THE POST OF DIRECTOR / GENERATION IN PUNJAB STATE POWER CORPORATION LIMITED",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/DirectorGenerationinPSPCL42112023.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "f34fb13229",
+   "title": "Link for uploading bank account details for refund of application fee against the post of Steno typist advertised vide CRA 293/19.",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://feerefsteno293.pspcl.in/",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "7159421590",
+   "title": "Public Notice for uploading bank account details for refund of application fee against the post of Steno typist advertised vide CRA 293/19.",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/Publicnotice13102023_page-0001.jpg",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "684413bea3",
+   "title": "Public Notice for recruitment of Assistant Engineer/OT (Electrical) in various disciplines for year 2024-25 in PSPCL based on GATE (Graduate",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse",
+    "graduate"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/Graduate-Aptitude2024-25.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "18f790dfa5",
+   "title": "Recruitment for the post of JE/Sub-Station against CRA 286/15)",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/cra-286-15.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "3dff2aab3e",
+   "title": "Recruitment for the posts of Assistant Engineer/OT (Electrical) & Assistant Engineer/OT (Civil) in PSPCL on the basis of GATE 2023 Marks aga",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/Public_Notice_for_GATE_2023.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "4c18552ab3",
+   "title": "Advertisement for the post of Director (Distribution) and Director (Commercial) in PSPCL.",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/pdfs/twenty-twentytwo/06/Advertisement for the post of Director (Distribution) and Director (Commercial) in PSPCL.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "e96b25fde0",
+   "title": "Advertisement for the post of Director (Technical) in PSTCL",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/pdfs/twenty-twentytwo/06/Advertisement for the post of Director (Technical) in PSTCL.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "d5cb1d2c1b",
+   "title": "Recruitment for the post of ASSISTANT LINEMAN against CRA 299/22",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/ASSISTANT-LINEMAN-against-CRA-29922.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "3e0ecbb59d",
+   "title": "Advertisement for the post of Member in Punjab State Electricity Regulatory Commission",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/pdfs/twenty-twentytwo/04/mayAdv_Member_in_PSERC25052022.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "11d8e5a399",
+   "title": "Advertisement for the post of Director/Finance in Punjab State Power Corporation Limited",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/pdfs/twenty-twentytwo/04/aP_Adv_for_the_post_of_Director_Finance_in19.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "404d14a065",
+   "title": "Public Notice for GATE 2023 marks based (Graduate Aptitude Test in Engineering) recruitment in PSPCL",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse",
+    "graduate"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/Graduate-Aptitude-Test-in-Engineering.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "34c5db7b50",
+   "title": "To invite applications for vacant post of Director in Uttarakhand Power Corporation Limited, Power Transmission Corporation of Uttarakhand L",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/pdf/10000/Uttrakhand-Director-post-advertisement-2021.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "362e5e6aa4",
+   "title": "Recruitment for the posts of Revenue Accountant (RA) & Clerk (CLK) (Non-technical) and Junior Engineer/Electrical, Assistant Lineman (ALM) a",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/cra-298-21.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "5224d9ce64",
+   "title": "Recruitment of posts against CRA 284/15",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/cra-284-15-2.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "9169a05101",
+   "title": "Recruitment for the posts of AE/OT (Electrical) and AM/IT Systems against advertisement no. CRA 296/19 (GATE 2019 score based)",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/cra-296-19-gate-2019-score-based-2.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "298d238137",
+   "title": "PUBLIC NOTICE FOR THE POST OF MEMBER IN PUNJAB STATE ELECTRICITY REGULATORY COMMISSION",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/pdf/10000/PSERC.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "35f27f9e49",
+   "title": "Vacancy Circular for the one Post of Private Secretary (On Contract) in the office of Ombudsman, Electricity, Punjab",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/pdf/10000/VC-PS-OMBUDSMAN.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "ff2461e2af",
+   "title": "ADVERTISEMENT FOR THE POST OF DIRECTOR/TECHNICAL, PSTCL",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/pdf/10000/ADVERTISEMENT-OF-DIRECTOR-TECHNICAL-OF-PSTCL-1.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "0701a90624",
+   "title": "Recruitment of various posts against CRA 293/19 & CRA 294/19",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/cra-293-19-cra-294-19.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "4603043204",
+   "title": "Recruitment for the post of 3500 Assistant Lineman against CRA 295/19",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/assistant-lineman-against-cra-295-19.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "eac1c491db",
+   "title": "Recruitment for the post of LDC/Typist, JE/Electrical and SSA against CRA 290/17 & CRA 291/17",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/cra-290-17-cra-291-17.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "d071eb7b4f",
+   "title": "Public Notice for GATE 2019 based recruitment in PSPCL for the post of AE/OT (Electrical, Civil) & AM/IT Systems",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/pdf/10000/GATE-2019-Public-notice-26.7.18.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "88a0beafc7",
+   "title": "Recruitment for the post of Director (Finance/Commercial) in PSTCL.",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/media/pdf/10000/adv.form-Dir-Fin-Comm.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "ad38294a8e",
+   "title": "Recruitment for the Post of Assitant Lineman against CRA 289/16",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/Otherlinks/cra-289-16.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "96d2ebce78",
+   "title": "Recruitment Section",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "http://docs.pspcl.in/vieworders.html?ofc=recruitment",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-12"
+  }
+ ]
 }
