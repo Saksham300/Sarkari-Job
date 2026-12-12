@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {"name":"PPSC","type":"html","url":"https://ppsc.gov.in/","org":"PPSC","scope":"punjab","tags":[],"enabled":true},
+    {"name":"PSSSB","type":"html","url":"https://sssb.punjab.gov.in/","org":"PSSSB","scope":"punjab","tags":[],"enabled":true},
+    {"name":"PSPCL","type":"html","url":"https://pspcl.in/Recruitment","org":"PSPCL","scope":"punjab","tags":[],"enabled":true,"verify_ssl":false},
+    {"name":"BHEL","type":"html","url":"http://careers.bhel.in/index.jsp","org":"BHEL","scope":"all-india","tags":["btech-cse"],"enabled":true,"verify_ssl":false},
+    {"name":"TCIL","type":"html","url":"https://www.tcil.net.in/current_opening.php","org":"TCIL","scope":"all-india","tags":["btech-cse"],"enabled":true,"verify_ssl":false},
+    {"name":"Example RSS (turn on after you confirm a real feed URL)","type":"rss","url":"https://example.com/feed/","org":"Aggregator","scope":"all-india","tags":[],"enabled":false}
+  ]
+}
