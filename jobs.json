@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "jobs": [
   {
    "id": "asrb-t3t4",
@@ -916,6 +916,18 @@
    "apply_url": "http://docs.pspcl.in/vieworders.html?ofc=recruitment",
    "source_url": "https://pspcl.in/Recruitment",
    "added": "2026-12-12"
+  },
+  {
+   "id": "ed6b8e7749",
+   "title": "Notice for Walk-in Appointments: Retired Linemen and Sub-Station Attendants (SSAs)",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://docs.pspcl.in/docs/dysecyrect20261215103223514.pdf",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-15"
   }
  ]
 }
