@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "sources": {
   "PPSC": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='ppsc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ppsc.gov.in', port=443) at 0x707dd1d13aa0>, 'Connection to pps"
+   "error": "HTTPSConnectionPool(host='ppsc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ppsc.gov.in', port=443) at 0x7806906a7680>, 'Connection to pps"
   },
   "PSSSB": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='sssb.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sssb.punjab.gov.in', port=443) at 0x707dd1d13770>, 'Con"
+   "error": "HTTPSConnectionPool(host='sssb.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sssb.punjab.gov.in', port=443) at 0x7806906a7830>, 'Con"
   },
   "PSPCL": {
    "ok": true,
@@ -20,7 +20,7 @@
   },
   "TCIL": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.tcil.net.in', port=443): Max retries exceeded with url: /current_opening.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tcil.net.in', port=443) at 0x707dd1"
+   "error": "HTTPSConnectionPool(host='www.tcil.net.in', port=443): Max retries exceeded with url: /current_opening.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tcil.net.in', port=443) at 0x780690"
   }
  }
 }
