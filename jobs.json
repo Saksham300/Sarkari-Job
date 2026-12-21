@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "jobs": [
-  {
-   "id": "asrb-t3t4",
-   "title": "Technical Assistant (T-3 & T-4)",
-   "org": "ASRB / ICAR",
-   "scope": "all-india",
-   "tags": [
-    "btech-cse",
-    "graduate"
-   ],
-   "last_date": "2026-12-17",
-   "apply_url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
-   "source_url": "https://www.asrb.org.in/"
-  },
-  {
-   "id": "becil-dmrc",
-   "title": "Executive (IT)",
-   "org": "BECIL / DMRC",
-   "scope": "all-india",
-   "tags": [
-    "btech-cse"
-   ],
-   "last_date": "2026-12-17",
-   "apply_url": "https://becilregistration.in/",
-   "source_url": "https://becilregistration.in/"
-  },
   {
    "id": "upsc-cds1-27",
    "title": "CDS (I) 2027",
