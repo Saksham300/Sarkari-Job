@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "jobs": [
   {
    "id": "upsc-cds1-27",
@@ -903,6 +903,30 @@
    "apply_url": "https://docs.pspcl.in/docs/dysecyrect20261215103223514.pdf",
    "source_url": "https://pspcl.in/Recruitment",
    "added": "2026-12-15"
+  },
+  {
+   "id": "cdae9f0806",
+   "title": "Recruitment of Clerks in PSPCL against CRA 319/2026",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/otherlinks/CRA-319-2026.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "117b991e2d",
+   "title": "Notice for Walk-in Appointments: Retired Linemen and Sub-Station Attendants (SSAs)",
+   "org": "PSPCL",
+   "scope": "punjab",
+   "tags": [],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://pspcl.in/otherlinks/Walk-in Appointments for Retiree Linemen and SSA.aspx",
+   "source_url": "https://pspcl.in/Recruitment",
+   "added": "2026-12-23"
   }
  ]
 }
