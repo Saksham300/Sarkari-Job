@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "jobs": [
   {
    "id": "upsc-cds1-27",
@@ -927,6 +927,34 @@
    "apply_url": "https://pspcl.in/otherlinks/Walk-in Appointments for Retiree Linemen and SSA.aspx",
    "source_url": "https://pspcl.in/Recruitment",
    "added": "2026-12-23"
+  },
+  {
+   "id": "961630cdc8",
+   "title": "Advertisement for recruitment of Personnel for TCIL Mauritius – Optical Cable Splicer (557.67 KB, EN)",
+   "org": "TCIL",
+   "scope": "all-india",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://www.tcil.net.in/docs/career/11122026.pdf",
+   "source_url": "https://www.tcil.net.in/current_opening.php",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "9d4c1b13e5",
+   "title": "Advertisement for recruitment of different personnel for TCIL Kuwait Project (584.21 KB, EN)",
+   "org": "TCIL",
+   "scope": "all-india",
+   "tags": [
+    "btech-cse"
+   ],
+   "last_date": "2099-12-31",
+   "date_known": false,
+   "apply_url": "https://www.tcil.net.in/docs/career/27112026.pdf",
+   "source_url": "https://www.tcil.net.in/current_opening.php",
+   "added": "2026-12-24"
   }
  ]
 }
