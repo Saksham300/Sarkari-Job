@@ -3,24 +3,24 @@
  "sources": {
   "PPSC": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='ppsc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ppsc.gov.in', port=443) at 0x7fc3c0023c20>, 'Connection to pps"
+   "error": "HTTPSConnectionPool(host='ppsc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ppsc.gov.in', port=443) at 0x7f2fe7713a10>, 'Connection to pps"
   },
   "PSSSB": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='sssb.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sssb.punjab.gov.in', port=443) at 0x7fc3c0023c50>, 'Con"
+   "error": "HTTPSConnectionPool(host='sssb.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sssb.punjab.gov.in', port=443) at 0x7f2fe77139e0>, 'Con"
   },
   "PSPCL": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='pspcl.in', port=443): Max retries exceeded with url: /Recruitment (Caused by ConnectTimeoutError(<HTTPSConnection(host='pspcl.in', port=443) at 0x7fc3c00494f0>, 'Connection t"
+   "ok": true,
+   "found": 65,
+   "new": 0
   },
   "BHEL": {
    "ok": false,
    "error": "503 Server Error: Service Unavailable for url: http://careers.bhel.in/index.jsp"
   },
   "TCIL": {
-   "ok": true,
-   "found": 2,
-   "new": 2
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.tcil.net.in', port=443): Max retries exceeded with url: /current_opening.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tcil.net.in', port=443) at 0x7f2fe7"
   }
  }
 }
