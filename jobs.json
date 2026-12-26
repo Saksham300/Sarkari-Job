@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "jobs": [
-  {
-   "id": "upsc-cds1-27",
-   "title": "CDS (I) 2027",
-   "org": "UPSC",
-   "scope": "all-india",
-   "tags": [
-    "graduate"
-   ],
-   "last_date": "2026-12-22",
-   "apply_url": "https://upsconline.gov.in/upsc/OTRP/",
-   "source_url": "https://upsc.gov.in/"
-  },
   {
    "id": "rbi-gradea",
    "title": "Officer Grade A",
