@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "jobs": [
-  {
-   "id": "rbi-gradea",
-   "title": "Officer Grade A",
-   "org": "RBI",
-   "scope": "all-india",
-   "tags": [
-    "graduate"
-   ],
-   "last_date": "2026-12-24",
-   "apply_url": "https://opportunities.rbi.org.in/",
-   "source_url": "https://opportunities.rbi.org.in/"
-  },
   {
    "id": "bhel-et",
    "title": "Engineer / Executive Trainee",
