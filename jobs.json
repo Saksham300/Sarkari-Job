@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-28",
+ "updated": "2027-01-01",
  "jobs": [
-  {
-   "id": "bhel-et",
-   "title": "Engineer / Executive Trainee",
-   "org": "BHEL",
-   "scope": "all-india",
-   "tags": [
-    "btech-cse"
-   ],
-   "last_date": "2026-12-28",
-   "apply_url": "http://careers.bhel.in/index.jsp",
-   "source_url": "http://careers.bhel.in/index.jsp"
-  },
-  {
-   "id": "tcil-cloud",
-   "title": "Cloud Solution Architect",
-   "org": "TCIL",
-   "scope": "all-india",
-   "tags": [
-    "btech-cse"
-   ],
-   "last_date": "2026-12-28",
-   "apply_url": "https://www.tcil.net.in/current_opening.php",
-   "source_url": "https://www.tcil.net.in/current_opening.php"
-  },
   {
    "id": "meity-sci-b",
    "title": "Scientist 'B'",
